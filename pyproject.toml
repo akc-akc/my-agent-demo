@@ -14,8 +14,11 @@ dependencies = [
     "python-dotenv>=1.2.4",
 ]
 
+#[project.scripts]
+#my-agent-demo = "my_agent_demo:main"
+
 [project.scripts]
-my-agent-demo = "my_agent_demo:main"
+my-agent-demo = "my_agent_demo.main:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
